@@ -24,7 +24,6 @@ Estudante de Ciência da Computação focado no desenvolvimento de soluções es
     </a>
 </p>
 
-
 <br>
 
 ### 🎓 Formação & Certificações
@@ -36,13 +35,6 @@ Estudante de Ciência da Computação focado no desenvolvimento de soluções es
 <br>
 
 ---
-
-### 🚀 Softwave Solutions (Projetos em Destaque)
-* 🔐 **[Gerador de Senhas Seguras](https://pcrzz.github.io/Gerador-de-Senhas-Seguras/)**: Ferramenta de alta entropia baseada no padrão NIST.
-* ✂️ **Sistema de Agendamento Profissional**: Automação e gestão para barbearias.
-
-
-
 ---
 
 ### 🤖 Linguagens e Tecnologias
